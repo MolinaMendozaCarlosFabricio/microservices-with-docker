@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Acciones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Registro de Acciones y Estados de Ánimo</h1>
+
+    <div id="full-name-display">
+        <!-- El nombre se insertará aquí -->
+    </div>
+
+    <div id="status-message"></div>
+
+    <section id="form-section">
+        <h2>Registrar/Actualizar Acción</h2>
+        <form id="action-form">
+            <input type="hidden" id="action-id" value="">
+            <div>
+                <label for="action">Acción:</label>
+                <input type="text" id="action" name="action" required>
+            </div>
+            <div>
+                <label for="mood">Estado de Ánimo:</label>
+                <input type="text" id="mood" name="mood" required>
+            </div>
+            <button type="submit" id="submit-button">Registrar</button>
+            <button type="button" id="cancel-update" style="display:none;">Cancelar Actualización</button>
+        </form>
+    </section>
+
+    <section id="list-section">
+        <h2>Registros Guardados</h2>
+        <table id="actions-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Acción</th>
+                    <th>Ánimo</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="actions-list">
+                </tbody>
+        </table>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
