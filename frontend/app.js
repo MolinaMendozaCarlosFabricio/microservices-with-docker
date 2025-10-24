@@ -1,5 +1,5 @@
 const API_PORT = 8000; 
-const API_BASE_URL = `http://localhost:${API_PORT}/`; 
+const API_BASE_URL = `http://98.87.206.76:${API_PORT}/`; 
 
 const actionForm = document.getElementById('action-form');
 const actionsList = document.getElementById('actions-list');
